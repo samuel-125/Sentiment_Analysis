@@ -1,0 +1,206 @@
+{
+  "best_model": "Linear Support Vector Machine",
+  "selection_metric": "f1_weighted",
+  "random_state": 42,
+  "test_size": 0.2,
+  "dataset": {
+    "path": "C:\\Users\\Dusa\\Documents\\Sentiment_Analysis\\data\\sentiment_dataset.json",
+    "total_records": 197363,
+    "train_records": 157890,
+    "test_records": 39473,
+    "sentiment_counts": {
+      "positive": 87180,
+      "neutral": 66820,
+      "negative": 43363
+    },
+    "source_counts": {
+      "twitter": 160840,
+      "reddit": 36523
+    }
+  },
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.9205532895903529,
+      "precision_weighted": 0.9220620602192912,
+      "recall_weighted": 0.9205532895903529,
+      "f1_weighted": 0.9205107303896514,
+      "classification_report": {
+        "negative": {
+          "precision": 0.8667720447103986,
+          "recall": 0.8851608439986164,
+          "f1-score": 0.8758699372504278,
+          "support": 8673.0
+        },
+        "neutral": {
+          "precision": 0.9110270421745832,
+          "recall": 0.9730619574977551,
+          "f1-score": 0.9410232288877632,
+          "support": 13364.0
+        },
+        "positive": {
+          "precision": 0.958022273895484,
+          "recall": 0.8979123652213811,
+          "f1-score": 0.9269939013559121,
+          "support": 17436.0
+        },
+        "accuracy": 0.9205532895903529,
+        "macro avg": {
+          "precision": 0.9119404535934885,
+          "recall": 0.9187117222392508,
+          "f1-score": 0.9146290224980343,
+          "support": 39473.0
+        },
+        "weighted avg": {
+          "precision": 0.9220620602192912,
+          "recall": 0.9205532895903529,
+          "f1-score": 0.9205107303896514,
+          "support": 39473.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          7677,
+          449,
+          547
+        ],
+        [
+          221,
+          13004,
+          139
+        ],
+        [
+          959,
+          821,
+          15656
+        ]
+      ],
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ]
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.730524662427482,
+      "precision_weighted": 0.7681184371849772,
+      "recall_weighted": 0.730524662427482,
+      "f1_weighted": 0.7186753043719243,
+      "classification_report": {
+        "negative": {
+          "precision": 0.878060263653484,
+          "recall": 0.43007033321803295,
+          "f1-score": 0.5773546939091402,
+          "support": 8673.0
+        },
+        "neutral": {
+          "precision": 0.840491958372753,
+          "recall": 0.6647710266387309,
+          "f1-score": 0.7423748642099106,
+          "support": 13364.0
+        },
+        "positive": {
+          "precision": 0.657959845873048,
+          "recall": 0.9303739389768295,
+          "f1-score": 0.7708061105699556,
+          "support": 17436.0
+        },
+        "accuracy": 0.730524662427482,
+        "macro avg": {
+          "precision": 0.7921706892997618,
+          "recall": 0.6750717662778646,
+          "f1-score": 0.6968452228963354,
+          "support": 39473.0
+        },
+        "weighted avg": {
+          "precision": 0.7681184371849772,
+          "recall": 0.730524662427482,
+          "f1-score": 0.7186753043719243,
+          "support": 39473.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3730,
+          814,
+          4129
+        ],
+        [
+          176,
+          8884,
+          4304
+        ],
+        [
+          342,
+          872,
+          16222
+        ]
+      ],
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ]
+    },
+    "Linear Support Vector Machine": {
+      "accuracy": 0.9458617282699566,
+      "precision_weighted": 0.9457089443763244,
+      "recall_weighted": 0.9458617282699566,
+      "f1_weighted": 0.9457299460808984,
+      "classification_report": {
+        "negative": {
+          "precision": 0.9125439624853459,
+          "recall": 0.897497982243745,
+          "f1-score": 0.9049584374818346,
+          "support": 8673.0
+        },
+        "neutral": {
+          "precision": 0.9549252418645559,
+          "recall": 0.9749326548937444,
+          "f1-score": 0.9648252369668247,
+          "support": 13364.0
+        },
+        "positive": {
+          "precision": 0.9551419157176716,
+          "recall": 0.9476370727231016,
+          "f1-score": 0.9513746941125666,
+          "support": 17436.0
+        },
+        "accuracy": 0.9458617282699566,
+        "macro avg": {
+          "precision": 0.9408703733558578,
+          "recall": 0.9400225699535304,
+          "f1-score": 0.9403861228537419,
+          "support": 39473.0
+        },
+        "weighted avg": {
+          "precision": 0.9457089443763244,
+          "recall": 0.9458617282699566,
+          "f1-score": 0.9457299460808984,
+          "support": 39473.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          7784,
+          292,
+          597
+        ],
+        [
+          156,
+          13029,
+          179
+        ],
+        [
+          590,
+          323,
+          16523
+        ]
+      ],
+      "labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ]
+    }
+  }
+}
